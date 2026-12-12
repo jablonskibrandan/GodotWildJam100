@@ -1,0 +1,20 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Script" path="res://scripts/game.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/arena.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/enemy.tscn" id="5"]
+[node name="Game" type="Node3D"]
+script = ExtResource("1")
+[node name="Arena" parent="." instance=ExtResource("2")]
+[node name="Player" parent="." instance=ExtResource("3")]
+position = Vector3(0, 0.08, 9)
+[node name="Enemies" type="Node3D" parent="."]
+[node name="EnemyA" parent="Enemies" instance=ExtResource("5")]
+position = Vector3(-4, 0.08, -3)
+[node name="EnemyB" parent="Enemies" instance=ExtResource("5")]
+position = Vector3(3, 0.08, -5)
+[node name="EnemyC" parent="Enemies" instance=ExtResource("5")]
+position = Vector3(0, 0.08, -9)
+[node name="Projectiles" type="Node3D" parent="."]
+[node name="HUD" parent="." instance=ExtResource("4")]

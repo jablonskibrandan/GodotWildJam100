@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3]
+[sub_resource type="CylinderMesh" id="Tank"]
+top_radius = 0.85
+bottom_radius = 0.85
+height = 2.8
+[sub_resource type="CylinderMesh" id="Pipe"]
+top_radius = 0.21
+bottom_radius = 0.21
+height = 4.0
+[sub_resource type="StandardMaterial3D" id="Metal"]
+albedo_color = Color(0.25, 0.29, 0.30, 1)
+metallic = 0.45
+[sub_resource type="StandardMaterial3D" id="Copper"]
+albedo_color = Color(0.65, 0.37, 0.17, 1)
+metallic = 0.55
+[node name="Boiler" type="Node3D"]
+[node name="Tank" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.4, 0)
+mesh = SubResource("Tank")
+material_override = SubResource("Metal")
+[node name="Stack" type="MeshInstance3D" parent="."]
+position = Vector3(0, 3.0, 0)
+mesh = SubResource("Pipe")
+material_override = SubResource("Copper")
+[node name="Pipe" type="MeshInstance3D" parent="."]
+position = Vector3(1.5, 1.2, 0)
+rotation = Vector3(0, 0, 1.5707963)
+mesh = SubResource("Pipe")
+material_override = SubResource("Copper")

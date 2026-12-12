@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://scenes/enemy.tscn" id="1"]
+[node name="Sentinel" instance=ExtResource("1")]
+role_name = "Armored Guard"
+max_health = 75.0
+move_speed = 1.9
+attack_damage = 20.0
+windup = 0.95
+recovery = 1.05
+armor_factor = 0.70
+tint = Color(0.38, 0.48, 0.59, 1)

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+[node name="CameraRig" type="Node3D"]
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 5.8, 7.8)
+rotation = Vector3(-0.48, 0, 0)
+current = true
+fov = 76.0
+near = 0.1

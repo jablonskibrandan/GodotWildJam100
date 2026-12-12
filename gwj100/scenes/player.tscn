@@ -1,0 +1,32 @@
+[gd_scene load_steps=9 format=3]
+[ext_resource type="Script" path="res://scripts/player.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/orbit_rig.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/projectile.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/camera_rig.tscn" id="4"]
+[sub_resource type="CapsuleShape3D" id="Shape"]
+radius = 0.38
+height = 1.7
+[sub_resource type="CapsuleMesh" id="Mesh"]
+radius = 0.38
+height = 1.7
+[sub_resource type="StandardMaterial3D" id="Material"]
+albedo_color = Color(0.7, 0.75, 0.82, 1)
+[sub_resource type="BoxMesh" id="Nose"]
+size = Vector3(0.18, 0.16, 0.42)
+[node name="Player" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1")
+projectile_scene = ExtResource("3")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.85, 0)
+shape = SubResource("Shape")
+[node name="BodyMesh" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.85, 0)
+mesh = SubResource("Mesh")
+material_override = SubResource("Material")
+[node name="FacingMarker" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.3, -0.32)
+mesh = SubResource("Nose")
+[node name="OrbitRig" parent="." instance=ExtResource("2")]
+[node name="CameraRig" parent="." instance=ExtResource("4")]

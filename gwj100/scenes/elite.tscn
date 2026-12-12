@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://scenes/enemy.tscn" id="1"]
+[node name="Elite" instance=ExtResource("1")]
+role_name = "Watch Captain"
+max_health = 135.0
+move_speed = 2.15
+attack_damage = 24.0
+attack_range = 1.65
+windup = 0.8
+recovery = 0.85
+xp_reward = 2
+tint = Color(0.5, 0.16, 0.77, 1)

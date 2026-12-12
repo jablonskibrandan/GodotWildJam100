@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bfvnal24c3xw1"]
+
+[ext_resource type="Script" uid="uid://dh0fmwh0gdul5" path="res://scripts/orbit_rig.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/orb.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/timing_target.tscn" id="6"]
+
+[sub_resource type="StandardMaterial3D" id="RingMaterial"]
+shading_mode = 0
+albedo_color = Color(0.52, 0.56, 0.68, 1)
+
+[node name="OrbitRig" type="Node3D" unique_id=1585280036]
+script = ExtResource("1")
+orb_scene = ExtResource("2")
+
+[node name="Ring" type="MeshInstance3D" parent="." unique_id=2048108822]
+material_override = SubResource("RingMaterial")
+cast_shadow = 0
+
+[node name="TimingTarget" parent="." unique_id=1697431595 instance=ExtResource("6")]

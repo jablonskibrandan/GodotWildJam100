@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://scenes/enemy.tscn" id="1"]
+[node name="Berserker" instance=ExtResource("1")]
+role_name = "Pursuer"
+max_health = 36.0
+move_speed = 4.0
+attack_damage = 10.0
+attack_range = 2.2
+windup = 0.48
+recovery = 1.05
+tint = Color(0.81, 0.39, 0.13, 1)
